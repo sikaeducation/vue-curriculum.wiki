@@ -17,7 +17,7 @@
 * [[Iteration]]
 * [[Conditional rendering]]
 * [[Computed properties]]
-* [[App Integration]]
+* [[App integration]]
 * [[Show vs. Render]]
 * [[2-way binding]]
 * [[Events]]
