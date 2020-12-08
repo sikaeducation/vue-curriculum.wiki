@@ -35,7 +35,7 @@ export default {
 <template>
   <p>{{ someProp }}</p>
   <p>{{ someOtherProp }}</p>
-  <p>{{ yetAnotherProp() }}</p>
+  <p>{{ resultOfYetAnotherProp }}</p>
 </template>
 
 <script>
@@ -45,6 +45,11 @@ export default {
     someProp: String,
     someOtherProp: String,
     yetAnotherProp: Function,
+  },
+  computed: {
+    resultOfYetAnotherProp() {
+      return this.yetAnotherProp()
+    },
   },
 </script>
 ```
