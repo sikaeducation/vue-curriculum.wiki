@@ -1,4 +1,4 @@
-Props are variables on a parent component that you want to make available on a child component:
+Props are variables on a parent component that you want to make available on a child component. You can pass in simple values (like strings and booleans), complex values (like objects), and even functions.
 
 ```vue
 // ParentComponent.vue
@@ -52,4 +52,54 @@ export default {
     },
   },
 </script>
+```
+
+There are two legal syntaxes for passing props into a component:
+
+```vue
+<SomeComponent v-bind:someProp="someState" />
+<SomeComponent :someProp="someState" />
+```
+
+There is no difference between them, and you should always use the shorter syntax.
+
+## Look Out
+
+Some common mistakes with props:
+
+### Saving Props in State
+
+There's no need to save props into state:
+
+```vue
+<script>
+export default {
+  props: {
+    someProp: String,
+  }
+  data() {
+    return {
+      someState: this.someProp // Don't do this!
+    }
+  },
+}
+</script>
+```
+
+### Mutating Props
+
+Use your props, but never modify them. Change them at their source by bubbling up events. You can also make derivative properties with computed properties.
+
+```vue
+export default {
+  props: {
+    someProp: String,
+  }
+  methods: {
+    mutateSomeProp() {
+      this.someProp = "Some other string" // Don't do this!
+      this.$emit("updateSomeProp", "Some other string") // Do this instead
+    }
+  }
+}
 ```
