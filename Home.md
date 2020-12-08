@@ -17,15 +17,15 @@
 * [[Iteration]]
 * [[Conditional rendering]]
 * [[Computed properties]]
-* [[App integration]]
 * [[Show vs. Render]]
 * [[2-way binding]]
 * [[Events]]
 * [[State]]
 * [[Data flow]]
-* [[Fetching]]
 * [[Errors]]
 * [[Validation]]
+* [[App integration]]
+* [[Fetching]]
 * [[Posting]]
 * [[Dynamic rendering]]
 * [[Active states]]
@@ -33,3 +33,4 @@
 ## Routines
 
 * [[Componentizing a page]]
+* [[App integration]]
