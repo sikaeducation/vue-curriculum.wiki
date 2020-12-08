@@ -91,6 +91,7 @@ export default {
 Use your props, but never modify them. Change them at their source by bubbling up events. You can also make derivative properties with computed properties.
 
 ```vue
+<script>
 export default {
   props: {
     someProp: String,
@@ -102,4 +103,5 @@ export default {
     }
   }
 }
+</script>
 ```
