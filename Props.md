@@ -63,6 +63,25 @@ There are two legal syntaxes for passing props into a component:
 
 There is no difference between them, and you should always use the shorter syntax.
 
+## Common Patterns
+
+### Aliasing Long Property Lookups
+
+```vue
+<script>
+export default {
+  props: {
+    someObject: Object,
+  },
+  computed: {
+    someProperty() {
+      return this.someObject.someDeep.nested.property
+    },
+  },
+}
+</script>
+```
+
 ## Look Out
 
 Some common mistakes with props:
@@ -95,13 +114,13 @@ Use your props, but never modify them. Change them at their source by bubbling u
 export default {
   props: {
     someProp: String,
-  }
+  },
   methods: {
     mutateSomeProp() {
       this.someProp = "Some other string" // Don't do this!
       this.$emit("updateSomeProp", "Some other string") // Do this instead
-    }
-  }
+    },
+  },
 }
 </script>
 ```
