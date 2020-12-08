@@ -4,8 +4,8 @@ Props are variables on a parent component that you want to make available on a c
 // ParentComponent.vue
 <template>
   <ChildComponent
-    :someProp="someState"                 // Name on the left is what the prop will be called in the child
-    :someOtherProp="someComputedProperty" // Name on the right is what it's called in the parent
+    :someProp="someState"               <!-- Name on the left is what the prop will be called in the child -->
+    :someOtherProp="someComputedProperty" <!-- Name on the right is what it's called in the parent -->
     :yetAnotherProp="someMethod"
   />
 </template>
