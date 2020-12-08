@@ -53,6 +53,7 @@ export default {
       return this.yetAnotherProp()
     },
   },
+}
 </script>
 ```
 
