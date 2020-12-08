@@ -24,7 +24,6 @@
 * [[Data flow]]
 * [[Errors]]
 * [[Validation]]
-* [[App integration]]
 * [[Fetching]]
 * [[Posting]]
 * [[Dynamic rendering]]
