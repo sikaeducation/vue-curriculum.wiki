@@ -33,3 +33,7 @@
 
 * [[Componentizing a page]]
 * [[App integration]]
+
+## Lessons
+
+## Concepts
