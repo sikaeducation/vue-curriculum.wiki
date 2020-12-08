@@ -29,3 +29,7 @@
 * [[Posting]]
 * [[Dynamic rendering]]
 * [[Active states]]
+
+## Routines
+
+* [[Componentizing a page]]
