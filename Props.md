@@ -13,8 +13,13 @@ Props are variables on a parent component that you want to make available on a c
 </template>
 
 <script>
+import ChildComponent from "@/components/ChildComponent"
+
 export default {
   name: "ParentComponent",
+  components: {
+    ChildComponent,
+  },
   data() {
     return { someState: "Hi!" }
   },
