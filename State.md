@@ -39,6 +39,7 @@ Some notes on state:
 Property names in state share the same namespace as computed properties and methods. This will error out:
 
 ```vue
+<script>
 export default {
   data() {
     return {
@@ -52,4 +53,5 @@ export default {
     message() {},
   }
 }
+</script>
 ```
