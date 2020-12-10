@@ -36,3 +36,7 @@ export default {
 }
 </script>
 ```
+
+## Lookout
+
+It's called 1-way binding for a reason! In the example above, pressing the button changes the state, and that state change is reflected down through the props. We can't also have a button in the child that changes the state in the parent. If a child component needs to change state in its parent, it needs to do it through events. State changes need to happen in the same place the state is held.
