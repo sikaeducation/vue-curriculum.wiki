@@ -31,8 +31,8 @@ Some notes on state:
 
 * If something never changes, it's not state. Return static values from computed properties instead.
 * State in one component may be passed into another component as props
-* State values are accessed with `this` in scripts, but don't require `this` in templates
-* Vue doesn't require anything special to set state like in React. You can assign new values directly.
+* State values are accessed with `this` in scripts, but don't require the `this` prefix in templates
+* Vue doesn't require anything special to set state like in React. You can assign new values directly, but you should only do it within the same component the state is kept in.
 
 ## Look Out
 
