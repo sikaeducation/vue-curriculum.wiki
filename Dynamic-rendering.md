@@ -33,7 +33,10 @@ You can pass props into a dynamic component, but you can easily run into a situa
 
 ```vue
 <template>
-  <component :propForComponentOne="someState" :propForComponentTwo="someOtherState" />
+  <component
+    :propForComponentOne="someState"
+    :propForComponentTwo="someOtherState"
+  />
 </template>
 ```
 
