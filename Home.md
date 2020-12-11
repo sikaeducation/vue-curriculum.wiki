@@ -24,7 +24,6 @@
 * [[Fetching]]
 * [[Posting]]
 * [[Dynamic rendering]]
-* [[Active states]]
 
 ## Routines
 
@@ -37,3 +36,4 @@
 
 * [[Data down, actions up]]
 * [[Component hierarchies]]
+* [[Active states]]
