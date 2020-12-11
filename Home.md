@@ -21,7 +21,6 @@
 * [[2-way binding]]
 * [[Events]]
 * [[State]]
-* [[Data flow]]
 * [[Errors]]
 * [[Validation]]
 * [[Fetching]]
