@@ -11,7 +11,6 @@
 * [[Build components]]
 * [[Props]]
 * [[Templates]]
-* [[Component hierarchies]]
 * [[Applying styles]]
 * [[1-way Binding]]
 * [[Iteration]]
@@ -38,3 +37,4 @@
 ## Concepts
 
 * [[Data down, actions up]]
+* [[Component hierarchies]]
