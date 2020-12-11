@@ -1,3 +1,5 @@
+[Official Vue docs on event handling](https://v3.vuejs.org/guide/events.html#multiple-event-handlers)
+
 ## In templates
 
 You attach event handlers in Vue with the `@` syntax:
