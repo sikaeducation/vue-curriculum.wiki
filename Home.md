@@ -20,7 +20,6 @@
 * [[2-way binding]]
 * [[Events]]
 * [[State]]
-* [[Errors]]
 * [[Validation]]
 * [[Fetching]]
 * [[Posting]]
