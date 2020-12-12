@@ -30,11 +30,11 @@
 * [[Componentizing a page]]
 * [[App integration]]
 
-## Lessons
-
 ## Concepts
 
 * [[Data down, actions up]]
 * [[Component hierarchies]]
 * [[Active states]]
 * [[Vue CLI]]
+* [[Component APIs]]
+* [[Virtual DOM]]
