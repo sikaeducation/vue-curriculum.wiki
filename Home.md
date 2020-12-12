@@ -22,7 +22,7 @@
 * [[State]]
 * [[Validation]]
 * [[Fetching]]
-* [[Posting]]
+* [[Form Submission]]
 * [[Dynamic rendering]]
 
 ## Routines
