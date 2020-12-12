@@ -93,7 +93,7 @@ export default {
 
 Vue is indifferent to how this is done. You can use native `fetch`, `axios`, or the HTTP library of your choice:
 
-```vue
+```js
 post("http://search-url.com", {
   method: "POST",
   headers: {
