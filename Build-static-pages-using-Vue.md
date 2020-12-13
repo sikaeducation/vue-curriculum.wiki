@@ -1,4 +1,6 @@
-[Scrimmage](https://github.com/sikaeducation/wineflix)
+## Scrimmage
+
+[Wineflix](https://github.com/sikaeducation/wineflix)
 
 ### Skills
 
