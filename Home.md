@@ -23,7 +23,7 @@
 * [[Validation]]
 * [[Fetching]]
 * [[Form Submission]]
-* [[Dynamic rendering]]
+* [[Dynamic Components]]
 
 ## Routines
 
