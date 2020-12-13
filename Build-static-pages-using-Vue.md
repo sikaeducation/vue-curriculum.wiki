@@ -2,7 +2,7 @@
 
 [Wineflix](https://github.com/sikaeducation/wineflix)
 
-### Skills
+## Skills
 
 * [[Build components]]
 * [[Props]]
