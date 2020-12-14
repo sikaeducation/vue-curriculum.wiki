@@ -56,7 +56,12 @@ You *can* use `v-model` on components (not just HTML elements), but it's a littl
 </template>
 
 <script>
+import MyCoolCustomInput from '@/components/MyCoolCustomInput';
+
 export default {
+  components: {
+    MyCoolCustomInput,
+  },
   data() {
     return {
       searchTerm: ""
