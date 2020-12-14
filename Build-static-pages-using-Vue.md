@@ -5,10 +5,10 @@
 ## Skills
 
 * [[Build components]]
-* [[Props]]
 * [[Templates]]
-* [[Applying styles]]
+* [[Props]]
 * [[1-way Binding]]
 * [[Iteration]]
 * [[Conditional rendering]]
 * [[Computed properties]]
+* [[Applying styles]]
