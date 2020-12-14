@@ -24,6 +24,7 @@
 * [[Fetching]]
 * [[Form Submission]]
 * [[Dynamic Components]]
+* [[Slots]]
 
 ## Routines
 
