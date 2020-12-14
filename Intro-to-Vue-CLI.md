@@ -6,4 +6,6 @@
 ## Resources
 
 * [[Vue CLI]]
+* [[Build Components]]
+* [[Templates]]
 * [Lesson Video](https://youtu.be/5ZZghoq3058)
