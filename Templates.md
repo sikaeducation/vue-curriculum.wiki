@@ -1,5 +1,3 @@
-[Official Vue docs on template syntax](https://v3.vuejs.org/guide/template-syntax.html#template-syntax)
-
 Templates are how HTML is represented in Vue. They work similar to templating mechanisms in other languages and frameworks. Some high-level ideas:
 
 * All regular HTML is valid (unlike JSX which requires special words for things like `class` or Pug which is an entirely new syntax)
@@ -92,3 +90,14 @@ const SomeComponent = {
 ```
 
 Use this syntax when you're making components without a build system. Other than challenges around escaping quotes, it has the same features as the SFC syntax.
+
+## Exercises
+
+* What's the relationship between HTML and Vue templates?
+* What are two ways you can use templates in Vue?
+* What specific considerations do you need to make for using Vue in a server-templated environment?
+* Where will the template look for `{{someProp}}`?
+
+## References
+
+* [Official Vue docs on template syntax](https://v3.vuejs.org/guide/template-syntax.html#template-syntax)
