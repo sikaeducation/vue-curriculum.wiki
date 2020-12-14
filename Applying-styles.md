@@ -1,5 +1,3 @@
-[Official Vue docs on style bindings](https://v3.vuejs.org/guide/class-and-style.html#class-and-style-bindings)
-
 Classes can be bound to components with a special syntax:
 
 ```vue
@@ -39,3 +37,12 @@ You can also do ternary expressions inside of arrays to toggle between two class
 ```vue
 <SomeComponent :class="[ ifThisIsTruthy ? 'this-class-will-there' : 'otherwise-this-will' ]"
 ```
+
+## Exercises
+
+* Bind a class to state
+* Toggle between two classes using a class biding
+
+## Resources
+
+* [Official Vue docs on style bindings](https://v3.vuejs.org/guide/class-and-style.html#class-and-style-bindings)
