@@ -6,16 +6,16 @@
   * [[Build Forms using Vue]]
   * [[Build owner/member pages using Vue]]
 
-### Skills
+### All Skills
 
 * [[Build components]]
-* [[Props]]
 * [[Templates]]
-* [[Applying styles]]
+* [[Props]]
 * [[1-way Binding]]
 * [[Iteration]]
 * [[Conditional rendering]]
 * [[Computed properties]]
+* [[Applying styles]]
 * [[Show vs. Render]]
 * [[2-way binding]]
 * [[Events]]
