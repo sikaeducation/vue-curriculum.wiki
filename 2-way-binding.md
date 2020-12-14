@@ -42,3 +42,48 @@ export default {
 ```
 
 Now, the state can be changed from either direction. This is a shorthand for binding the value of the input to state and updating the state on the `change` event.
+
+## 2-way Binding On Components
+
+You *can* use `v-model` on components (not just HTML elements), but it's a little trickier:
+
+```vue
+// SomeComponent.vue
+<template>
+  <form>
+    <MyCoolCustomInput v-model:searchTerm="searchTerm" />
+  </form>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      searchTerm: ""
+    }
+  }
+}
+</script>
+
+// MyCoolCustomInput.vue
+<template>
+  <form>
+    <input :value="searchTerm" @input="$emit('update:searchTerm', $event.target.value)" />
+  </form>
+</template>
+
+<script>
+export default {
+  props: {
+    searchTerm: ""
+  }
+}
+</script>
+```
+
+Watch the syntax on that *very* carefully. Some notes:
+
+* `v-model:searchTerm="searchTerm"` - The first `searchTerm` is what the prop will be called in the child component, the second is what it's called in the parent
+* The binding on the child component is *1-way*. Bind the value of the HTML element on the child component to whatever you named the prop.
+* Fire an event when the child component changes in the format `update:propName`. `v-model` will listen for this change automatically.
+* Pass the updated value into the event. You can access this on `<input />` elements with `$event.target.value`.
