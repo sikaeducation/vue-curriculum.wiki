@@ -107,3 +107,22 @@ app.component('some-component', SomeComponent) // Registers the component
 app.component('some-other-component', SomeOtherComponent) // Registers the component
 app.mount('#app') // Renders the app inside of a DOM element with the ID "app"
 ```
+
+## Exercises
+
+Which of these are valid component names?
+
+* `<CartItem />`
+* `<Item />`
+* `tab.vue`
+* `<cart-item-heading />`
+* `<cartItemDisabled />`
+* `<AppSidebar />`
+* `import BlogPost from "BlogPost";`
+* `<StarRating />`
+* `user-addr.vue`
+* `<comments />`
+
+## Resources
+
+* [Official Vue style guide](https://v3.vuejs.org/style-guide/)
