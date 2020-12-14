@@ -5,7 +5,7 @@
 
 ## Resources
 
-* [Official Vue docs on Components]()
+* [Official Vue docs on Components](https://v3.vuejs.org/guide/component-basics.html)
 * [[Props]]
 * [[1-way Binding]]
-* [Lesson video]()
+* [Lesson video](https://youtu.be/-ixvMI4j_-4)
