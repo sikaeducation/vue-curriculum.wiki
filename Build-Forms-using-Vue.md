@@ -2,10 +2,10 @@
 
 [Conference Registration](https://github.com/sikaeducation/conference-registration)
 
-## Skills
+## Skills You'll Need
 
-* [[2-way binding]]
-* [[Events]]
 * [[State]]
+* [[Events]]
+* [[2-way binding]]
 * [[Validation]]
 * [[Form Submission]]
