@@ -2,10 +2,10 @@
 
 [Video Search](https://github.com/sikaeducation/video-search)
 
-## Skills
+## Skills You'll Need
 
 * [[Show vs. Render]]
-* [[Events]]
+* [[2-way binding]]
 * [[State]]
 * [[Fetching]]
 
