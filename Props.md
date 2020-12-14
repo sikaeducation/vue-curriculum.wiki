@@ -1,5 +1,3 @@
-[Official Vue docs on Props](https://v3.vuejs.org/guide/component-props.html#passing-static-or-dynamic-props)
-
 Props are variables on a parent component that you want to make available on a child component. You can pass in simple values (like strings and booleans), complex values (like objects), and even functions.
 
 ```vue
@@ -163,3 +161,14 @@ export default {
 }
 </script>
 ```
+
+## Exercises
+
+* What's the difference between `:someProp="someState"` and `someProp="someState"`?
+* What's the difference between `:someProp="someState"` and `v-bind:someProp="someState"`?
+* What kinds of types can you pass into a prop?
+* Build 3 components that take static and dynamic props
+
+## Resources
+
+* [Official Vue docs on Props](https://v3.vuejs.org/guide/component-props.html#passing-static-or-dynamic-props)
