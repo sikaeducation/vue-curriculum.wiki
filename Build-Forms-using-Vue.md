@@ -7,5 +7,6 @@
 * [[State]]
 * [[Events]]
 * [[2-way binding]]
+* [[Slots]]
 * [[Validation]]
 * [[Form Submission]]
