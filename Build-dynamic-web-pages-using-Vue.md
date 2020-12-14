@@ -1,1 +1,3 @@
-[Scrimmage](https://github.com/sikaeducation/recipe-hero)
+## Scrimmage
+
+[Recipe Hero](https://github.com/sikaeducation/recipe-hero)
