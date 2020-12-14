@@ -21,3 +21,7 @@
 
 * [[Intro to Vue CLI]]
 * [[Component Hierarchies]]
+
+## Other Resources
+
+* [Official component overview](https://v3.vuejs.org/guide/component-basics.html)
