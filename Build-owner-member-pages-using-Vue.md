@@ -2,8 +2,7 @@
 
 [Sika Shoes](https://github.com/sikaeducation/sika-shoes)
 
-## Skills
+## Skills You'll Need
 
-* [[Data flow]]
-* [[Dynamic rendering]]
+* [[Dynamic Components]]
 * [[Active states]]
