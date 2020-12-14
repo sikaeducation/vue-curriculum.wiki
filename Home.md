@@ -39,3 +39,12 @@
 * [[Vue CLI]]
 * [[Component APIs]]
 * [[Virtual DOM]]
+
+## Lessons
+
+* [[Intro to Vue CLI]]
+* [[Component Hierarchies]]
+
+## Meta
+
+* [[Orientation]]
