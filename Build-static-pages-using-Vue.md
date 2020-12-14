@@ -4,6 +4,7 @@
 
 ## Skills You'll Need
 
+* [[Vue CLI]]
 * [[Build components]]
 * [[Templates]]
 * [[Props]]
