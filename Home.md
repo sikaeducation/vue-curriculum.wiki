@@ -19,3 +19,4 @@
 
 * [[Orientation]]
 * [[App integration]]
+* [[Linting]]
