@@ -20,3 +20,5 @@
 * [[Orientation]]
 * [[App integration]]
 * [[Linting]]
+* [[Installing node]]
+* [[Installing Docker]]
