@@ -22,6 +22,8 @@
 
 * [[Intro to Vue CLI]]
 * [[Component Hierarchies]]
+* [[Componetization Practice]]
+* [[Data Flow]]
 
 ## Other Resources
 
