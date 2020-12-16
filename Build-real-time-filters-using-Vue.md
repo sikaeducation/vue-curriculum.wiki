@@ -7,5 +7,6 @@
 * [[Show vs. Render]]
 * [[2-way binding]]
 * [[State]]
+* [[Events]]
 * [[Fetching]]
 
