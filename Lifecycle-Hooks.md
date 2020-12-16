@@ -41,3 +41,7 @@ Inside of lifecycle hooks, you can access state, computed properties, methods, a
 * When a component is `mounted`, the DOM is available
 * `updated` and `beforeUpdate` can be used to slow down how often a component is rerendering, even if the data is reacting much faster
 * `unmounted` is used to clean up things like timers or things that might leak memory over time
+
+## Resources
+
+* [Official Vue docs on Lifecycle Hooks](https://v3.vuejs.org/guide/instance.html#lifecycle-diagram)
