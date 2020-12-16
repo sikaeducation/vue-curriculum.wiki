@@ -64,7 +64,7 @@ export default {
 
 **Within those methods, use arrow functions**
 
-```vue
+```js
 export default {
   computed: {
     someComputedProperty() {
