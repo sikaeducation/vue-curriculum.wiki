@@ -194,11 +194,14 @@ In Vue, you'll mostly work with "default" imports and exports where files only e
 
 ```vue
 // SomeComponent.vue
+<script>
 export default {
   name: "SomeComponent",
 }
+</script>
 
 // AnotherComponent.vue
+<script>
 import SomeComponent from "./SomeComponent.vue"
 
 export default {
@@ -207,6 +210,7 @@ export default {
     SomeComponent, // Also uses object shorthand!
   },
 }
+</script>
 ```
 
 ## Fetch and Promises
