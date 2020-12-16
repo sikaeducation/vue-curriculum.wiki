@@ -24,6 +24,7 @@
 * [[Component Hierarchies]]
 * [[Componetization Practice]]
 * [[Data Flow]]
+* [[ES5+ and Computed Properties]]
 
 ## Questions
 
