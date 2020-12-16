@@ -9,4 +9,5 @@
 * [[State]]
 * [[Events]]
 * [[Fetching]]
+* [[Lifecycle Methods]]
 
