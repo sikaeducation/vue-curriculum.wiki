@@ -31,6 +31,8 @@
 * [Beyonce Hashes](https://repl.it/@KyleCoberly/Beyonce-NoAnswers#index.js)
 * [[Computed properties]]
 
+## Data
+
 ```js
 const beyonce = {
   hits: [
