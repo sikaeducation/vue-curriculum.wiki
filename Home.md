@@ -23,3 +23,4 @@
 * [[Installing node]]
 * [[Installing Docker]]
 * [[Modern JS]]
+* [[Applicative Programming]]
