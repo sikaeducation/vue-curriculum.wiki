@@ -174,7 +174,7 @@ These are handy for combining and making shallow copies of things.
 
 JavaScript has modules now!
 
-```
+```js
 // some-module.js
 function someFunction(){
 }
