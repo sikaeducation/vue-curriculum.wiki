@@ -1,6 +1,7 @@
 ## Scrimmage
 
-[Wineflix](https://github.com/sikaeducation/wineflix)
+* [Wineflix](https://github.com/sikaeducation/wineflix)
+* [WineFlix in CodeIgniter](https://github.com/sikaeducation/wineflix-codeigniter)
 
 ## Skills You'll Need
 
