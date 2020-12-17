@@ -28,6 +28,7 @@
 
 ## Resources
 
+* [Lesson recording](https://youtu.be/eo_lMrocIYw)
 * [Beyonce Hashes](https://repl.it/@KyleCoberly/Beyonce-NoAnswers#index.js)
 * [[Computed properties]]
 
