@@ -25,3 +25,4 @@
 * [[Modern JS]]
 * [[Applicative Programming]]
 * [[Dev Tools]]
+* [[Libraries]]
