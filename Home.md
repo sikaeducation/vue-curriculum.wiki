@@ -2,7 +2,7 @@
 
 * [[Build dynamic web pages using Vue]]
   * [[Build static pages using Vue]]
-  * [[Build Forms using Vue]]
+  * [[Build forms using Vue]]
   * [[Build real-time filters using Vue]]
   * [[Build owner/member pages using Vue]]
 
