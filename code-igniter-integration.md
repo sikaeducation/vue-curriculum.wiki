@@ -1,6 +1,8 @@
 # Integrating Vue.js with Code Igniter 3
 
-See a [working example](https://github.com/sikaeducation/code-igniter-vue-integration).
+* See a [working example](https://github.com/sikaeducation/code-igniter-vue-integration).
+* Watch the [lesson video](https://youtu.be/KOcPsH5lEJ4)
+* Do the [WineFlix scrimmage](https://github.com/sikaeducation/wineflix-codeigniter) in Code Igniter
 
 ## Steps
 
