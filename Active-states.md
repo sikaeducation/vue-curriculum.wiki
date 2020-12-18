@@ -37,7 +37,7 @@ export default {
     };
   },
   methods: {
-    switch(item){
+    switch(destination){
       this.currentItem = destination;
     },
   },
