@@ -54,7 +54,7 @@ export default {
       componentName: "ComponentTwo",
     }
   },
-  components: {
+  computed: {
     currentComponentPropsData() {
       const props = {
         ComponentOne: {
