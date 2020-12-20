@@ -6,3 +6,7 @@
 
 * [[Dynamic Components]]
 * [[Active states]]
+
+## Lessons
+
+* [[Dynamic Pages]]
